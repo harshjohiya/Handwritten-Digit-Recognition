@@ -33,15 +33,14 @@ Dense layers for classification, with a final 10-unit Softmax layer to output th
 How to Use
 Clone the repository:
 
-Bash
-
 git clone https://github.com/harshjohiya/Handwritten-Digit-Recognition.git
+
 Install dependencies:
 
-Bash
-
 pip install numpy pandas matplotlib seaborn tensorflow
+
 Run the Jupyter Notebook: Open and run the Handwritten_digit_recognition.ipynb notebook in a Jupyter environment.
 
-Results 🚀
+Results 
+
 The model was trained for 30 epochs and achieved a final validation accuracy of approximately 98.8%, demonstrating its effectiveness in correctly classifying unseen handwritten digits.
